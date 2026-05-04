@@ -1,0 +1,24 @@
+# --- Frontend (Next.js) ---
+fe/node_modules/
+fe/.next/
+fe/out/
+fe/build/
+fe/.env*
+fe/.vercel
+fe/npm-debug.log*
+
+# --- Backend (Laravel) ---
+be/vendor/
+be/.env
+be/storage/*.key
+be/storage/framework/cache/data/*
+be/storage/framework/sessions/*
+be/storage/framework/views/*
+be/storage/logs/*.log
+be/public/storage
+be/bootstrap/cache/*
+
+# --- Misc ---
+.DS_Store
+.vscode/
+.idea/
