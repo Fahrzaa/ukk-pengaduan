@@ -11,4 +11,5 @@ Route::get('/user', function (Request $request) {
 Route::post("/register", [GlobalController::class, "handleRegis"]);
 Route::post("/login", [GlobalController::class, "handleAuth"]);
 Route::get("/getPengaduan", [GlobalController::class, "handleAuth"]);
+Route::post("/cekdata", [GlobalController::class, "handleCek"]);
 Route::post("/pengaduan", [GlobalController::class, "handlePengaduan"]);

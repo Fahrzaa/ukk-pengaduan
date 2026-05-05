@@ -52,6 +52,23 @@ class GlobalController extends Controller
         ], 200);
     }
 
+    public function handleCek(Request $r)
+    {
+        $check = Pengaduan::where("token", $r->token)->first();
+
+        if (!$check) {
+            return response()->json([
+                "message" => "Data not found / data tidak di temukan",
+                "status" => "error"
+            ], 404);
+        }
+
+        return response()->json([
+            "status" => "success",
+            "data" => $check
+        ], 200);
+    }
+
     public function handlePengaduan(Request $r)
     {
 
